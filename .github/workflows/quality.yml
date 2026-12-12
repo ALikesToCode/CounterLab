@@ -31,6 +31,12 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Verify executable entry points
+        run: |
+          for script in run-contained-pnpm setup-contained-runtime start-contained-runtime contained-runtime-adapter; do
+            test -x "./scripts/$script.sh" || { echo "Missing executable bit on scripts/$script.sh" >&2; exit 1; }
+          done
+
       - name: Set up Node
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
@@ -61,6 +67,9 @@ jobs:
 
       - name: Verify repository formatting
         run: ./scripts/run-contained-pnpm.sh exec prettier --check .
+
+      - name: Prepare pinned tools for contained runtime tests
+        run: ./scripts/setup-contained-runtime.sh
 
       - name: Run TypeScript authority and UI tests
         run: ./scripts/run-contained-pnpm.sh test:ts
