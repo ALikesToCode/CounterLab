@@ -1465,7 +1465,7 @@ export function bindFrozenWorkerRelease(
     !Number.isInteger(identity.clientPublicAssetCount) ||
     identity.clientPublicAssetCount < 1 ||
     identity.clientPublicAssetCount > identity.clientAssetCount ||
-    identity.viteVersion !== "8.1.4" ||
+    identity.viteVersion !== "8.1.6" ||
     identity.wranglerVersion !== "4.110.0"
   ) {
     throw new Error("frozen Worker release identity is invalid");

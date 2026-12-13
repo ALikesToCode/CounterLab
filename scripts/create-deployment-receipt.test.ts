@@ -143,7 +143,7 @@ describe("deployment receipt Worker identity", () => {
     clientAssetCount: 27,
     clientPublicAssetsSha256: "4".repeat(64),
     clientPublicAssetCount: 25,
-    viteVersion: "8.1.4" as const,
+    viteVersion: "8.1.6" as const,
     wranglerVersion: "4.110.0" as const,
   };
   const bindings = [

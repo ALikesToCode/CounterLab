@@ -901,7 +901,7 @@ describe("CounterLabApiClient", () => {
         clientAssetCount: 27,
         clientPublicAssetsSha256: "4".repeat(64),
         clientPublicAssetCount: 25,
-        viteVersion: "8.1.4",
+        viteVersion: "8.1.6",
         wranglerVersion: "4.110.0",
       },
       sandbox: "local-runner-required",

@@ -43,7 +43,7 @@ const configuredHealth: CapabilityHealth = {
     clientAssetCount: 27,
     clientPublicAssetsSha256: "4".repeat(64),
     clientPublicAssetCount: 25,
-    viteVersion: "8.1.4",
+    viteVersion: "8.1.6",
     wranglerVersion: "4.110.0",
   },
   requestId: "request_judge_1",
@@ -152,7 +152,7 @@ describe("JudgeModeView", () => {
       /fetchable public client files\s*25/i,
     );
     expect(document.body).toHaveTextContent(
-      /vite\s*8\.1\.4.*wrangler\s*4\.110\.0/i,
+      /vite\s*8\.1\.6.*wrangler\s*4\.110\.0/i,
     );
     expect(
       screen.getByRole("link", {

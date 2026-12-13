@@ -15,7 +15,7 @@ import { z } from "zod";
 const Sha256Schema = z.string().regex(/^[a-f0-9]{64}$/u);
 const GitCommitSchema = z.string().regex(/^[a-f0-9]{40}$/u);
 const PinnedBuildToolVersionsSchema = z.strictObject({
-  vite: z.literal("8.1.4"),
+  vite: z.literal("8.1.6"),
   wrangler: z.literal("4.110.0"),
 });
 
@@ -137,7 +137,7 @@ export const FrozenWorkerReleaseManifestSchema = z
     workerBundleSize: z.number().int().positive(),
     clientDirectoryPath: z.literal("apps/web/dist/client"),
     ...FrozenClientAssetCollectionSchema.shape,
-    viteVersion: z.literal("8.1.4"),
+    viteVersion: z.literal("8.1.6"),
     wranglerVersion: z.literal("4.110.0"),
   })
   .superRefine((manifest, context) => {
@@ -173,7 +173,7 @@ export type FrozenWorkerReleaseIdentity = {
   clientAssetCount: number;
   clientPublicAssetsSha256: string;
   clientPublicAssetCount: number;
-  viteVersion: "8.1.4";
+  viteVersion: "8.1.6";
   wranglerVersion: "4.110.0";
 };
 

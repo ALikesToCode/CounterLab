@@ -1578,7 +1578,7 @@ export const DeploymentReceiptV4Schema = z
     clientAssetCount: z.number().int().positive(),
     clientPublicAssetsSha256: Sha256Schema,
     clientPublicAssetCount: z.number().int().positive(),
-    viteVersion: z.literal("8.1.4"),
+    viteVersion: z.literal("8.1.6"),
     wranglerVersion: z.literal("4.110.0"),
     dryRunSha256: Sha256Schema,
     dryRunFileCount: z.literal(1),

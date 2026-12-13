@@ -114,7 +114,7 @@ const ReleaseIdentitySchema = z
         clientAssetCount: z.number().int().positive(),
         clientPublicAssetsSha256: z.string().regex(/^[a-f0-9]{64}$/),
         clientPublicAssetCount: z.number().int().positive(),
-        viteVersion: z.literal("8.1.4"),
+        viteVersion: z.literal("8.1.6"),
         wranglerVersion: z.literal("4.110.0"),
       })
       .strict(),

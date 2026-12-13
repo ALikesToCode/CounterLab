@@ -5,7 +5,7 @@
   "environmentKind": "local_candidate",
   "sourceCommit": "6f5513674e6db3a6222580121f4b5c11b2f53dda",
   "registryHash": "6606edcaa634aea681c80398938e2bf97eab5894093168c24ec07a7c21cdf882",
-  "bindingsHash": "0c7c7a5d51bf52931c1a44311f7eb2941568280ca541fec641dbce118b2c5e21",
+  "bindingsHash": "e55a634295a4674cef0f2bdd4c81d4a5038fa69f8cf736a659ce09b60f1ef30e",
   "platform": {
     "os": "linux",
     "architecture": "amd64"
@@ -61,19 +61,19 @@
   },
   "resourceLimitProfileId": "runner-resource-limits-v1",
   "lockHashes": {
-    "requirements-build-lock": "3f81fa90d6adf1e490ab6d104f824f1aabc7d2405be81c9f25be89195d434301",
+    "requirements-build-lock": "1f657327b2df81d23bddcbe712abb0026c19c7d96c69569b58162ca90a85f6b3",
     "requirements-runner-lock": "d1733be5514921a62525b57c44b1c5f4939a5dd959f34b008fc171a17434c228",
     "requirements-sbom-lock": "ed6a8ddfde42de85504e8e5ff5f2df7e20b02a03ff6d0bd9c70beefad4ebc3c0",
-    "pnpm-lock": "d1faf4c945f340c605f882f5e508698fc2a537d24f8af65a8c67df79176d73a8",
+    "pnpm-lock": "62ae6eacff94eb9b5002599a31bd2daca3ea77d07d7c5fc217fbc6f8cfd19621",
     "sbom-tool-lock": "fe06ab599ebf5feb05dbc53b7b13f2042af7c1e0879cc2c84e311c352d053d1f"
   },
   "sbomHashes": {
-    "node-sbom": "acd31358dfebccb99ea22d042887650423c625cc50eb8e6742aa602bd5448745",
+    "node-sbom": "fda1c90dac674b3e4f47b784d391aead570c812ed4d65f5ee724583b44590c30",
     "python-sbom": "24f1d2cf673e8ac7c45289d3fbbc900f609ca53430b4166597b493fac8debc54",
     "runner-container-sbom": "02f86c20d3e8e21eb5f44cf00bed06d573d0b3539a45e00726c4e0728618ae72"
   },
   "sbomManifestEvidenceId": "sbom-manifest-v1",
-  "sbomManifestHash": "d9c8ecf573b3fdca92fc2f9ef99e3c079aa45c5d36fbb40472f3d61fdf2f5a5c",
+  "sbomManifestHash": "fb789a848aec4217c58253426576d1da775041df30001b04d1ded024f69b5301",
   "vulnerabilityReportEvidenceId": "vulnerability-report-v2",
   "vulnerabilityReportHash": "b6494e5cc8838fbe8a164ba3951761c36f61448b995e186f9fc165294d6e9ef9",
   "vexEvidenceId": "cpython-html-parser-vex-v1",

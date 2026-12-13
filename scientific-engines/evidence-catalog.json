@@ -185,7 +185,7 @@
       "id": "internal-mutations-integrity-v2",
       "kind": "integrity",
       "path": "scientific-engines/fixtures/validation/internal-mutations-integrity-v2.json",
-      "sha256": "84d37f2a96f8c3968a2afc786d9ff95fe580ca54b6042dd1b26739140c823406",
+      "sha256": "46c14483cd8c40c009d77694c60419ac09e1dc92e98ed0cd9adce2d522a3ffcf",
       "status": "VERIFIED",
       "limitations": []
     },
@@ -237,7 +237,7 @@
       "id": "requirements-build-lock",
       "kind": "lockfile",
       "path": "requirements.build.lock.txt",
-      "sha256": "3f81fa90d6adf1e490ab6d104f824f1aabc7d2405be81c9f25be89195d434301",
+      "sha256": "1f657327b2df81d23bddcbe712abb0026c19c7d96c69569b58162ca90a85f6b3",
       "status": "VERIFIED",
       "limitations": [
         "Resolved for CPython 3.13.14 on Linux amd64."
@@ -277,7 +277,7 @@
       "id": "pnpm-lock",
       "kind": "lockfile",
       "path": "pnpm-lock.yaml",
-      "sha256": "d1faf4c945f340c605f882f5e508698fc2a537d24f8af65a8c67df79176d73a8",
+      "sha256": "62ae6eacff94eb9b5002599a31bd2daca3ea77d07d7c5fc217fbc6f8cfd19621",
       "status": "VERIFIED",
       "limitations": []
     },
@@ -285,7 +285,7 @@
       "id": "node-sbom",
       "kind": "sbom",
       "path": "docs/sbom/node.cdx.json",
-      "sha256": "acd31358dfebccb99ea22d042887650423c625cc50eb8e6742aa602bd5448745",
+      "sha256": "fda1c90dac674b3e4f47b784d391aead570c812ed4d65f5ee724583b44590c30",
       "status": "VERIFIED",
       "limitations": [
         "This CycloneDX document inventories production Node dependencies from the lockfile."
@@ -315,7 +315,7 @@
       "id": "sbom-manifest-v1",
       "kind": "sbom_manifest",
       "path": "docs/sbom/manifest.json",
-      "sha256": "d9c8ecf573b3fdca92fc2f9ef99e3c079aa45c5d36fbb40472f3d61fdf2f5a5c",
+      "sha256": "fb789a848aec4217c58253426576d1da775041df30001b04d1ded024f69b5301",
       "status": "VERIFIED",
       "limitations": [
         "Vulnerability findings remain a separate release artifact."
