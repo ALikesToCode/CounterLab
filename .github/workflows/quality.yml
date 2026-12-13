@@ -71,6 +71,11 @@ jobs:
       - name: Prepare pinned tools for contained runtime tests
         run: ./scripts/setup-contained-runtime.sh
 
+      - name: Install Bubblewrap for launch-boundary tests
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends bubblewrap
+
       - name: Run TypeScript authority and UI tests
         run: ./scripts/run-contained-pnpm.sh test:ts
 

@@ -448,6 +448,8 @@ def test_executor_loads_only_bounded_fixed_outputs_and_records_enforcement(
         / "node_modules/.cache/counterlab-v6.1/releases"
         / f"timeout-control-{'e' * 40}-{os.getpid()}.json"
     )
+    if with_control_receipt:
+        control_receipt.parent.mkdir(parents=True, exist_ok=True)
     executor = DockerAdapterExecutor(
         image="counterlab-runner:local",
         docker_bin=(str(CONTAINED_RUNTIME_ADAPTER) if contained else "docker"),
