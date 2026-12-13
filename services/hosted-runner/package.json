@@ -15,7 +15,7 @@
     "@counterlab/generative-ui-contracts": "workspace:*",
     "@counterlab/session-core": "workspace:*",
     "@openai/codex": "0.144.4",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "esbuild": "0.28.1",

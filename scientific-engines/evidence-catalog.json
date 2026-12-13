@@ -277,7 +277,7 @@
       "id": "pnpm-lock",
       "kind": "lockfile",
       "path": "pnpm-lock.yaml",
-      "sha256": "62ae6eacff94eb9b5002599a31bd2daca3ea77d07d7c5fc217fbc6f8cfd19621",
+      "sha256": "19414bf28af0293d9d5e8b5f80d5a8e2ed1c8cde9b2d85c956566a0851a4c741",
       "status": "VERIFIED",
       "limitations": []
     },
@@ -285,7 +285,7 @@
       "id": "node-sbom",
       "kind": "sbom",
       "path": "docs/sbom/node.cdx.json",
-      "sha256": "fda1c90dac674b3e4f47b784d391aead570c812ed4d65f5ee724583b44590c30",
+      "sha256": "42f0c154891f22a7ab065faa35a9ad7d9f672844365777f61775e9be8866f4cf",
       "status": "VERIFIED",
       "limitations": [
         "This CycloneDX document inventories production Node dependencies from the lockfile."
@@ -315,7 +315,7 @@
       "id": "sbom-manifest-v1",
       "kind": "sbom_manifest",
       "path": "docs/sbom/manifest.json",
-      "sha256": "fb789a848aec4217c58253426576d1da775041df30001b04d1ded024f69b5301",
+      "sha256": "fb8825380d0676a03b354a2d8bf9dbc883619a48d2d43b940659e5d65f2f438e",
       "status": "VERIFIED",
       "limitations": [
         "Vulnerability findings remain a separate release artifact."

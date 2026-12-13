@@ -175,7 +175,10 @@
           ],
           "additionalProperties": false
         }
-      ]
+      ],
+      "items": false,
+      "minItems": 2,
+      "maxItems": 2
     },
     "cells": {
       "minItems": 4,
@@ -237,7 +240,10 @@
                     ],
                     "additionalProperties": false
                   }
-                ]
+                ],
+                "items": false,
+                "minItems": 2,
+                "maxItems": 2
               },
               "classificationId": {
                 "type": "string",
@@ -406,7 +412,10 @@
                     ],
                     "additionalProperties": false
                   }
-                ]
+                ],
+                "items": false,
+                "minItems": 2,
+                "maxItems": 2
               },
               "classificationId": {
                 "type": "string",

@@ -270,7 +270,10 @@
           ],
           "additionalProperties": false
         }
-      ]
+      ],
+      "items": false,
+      "minItems": 2,
+      "maxItems": 2
     },
     "alternatives": {
       "maxItems": 8,

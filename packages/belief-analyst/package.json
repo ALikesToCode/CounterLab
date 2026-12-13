@@ -10,6 +10,6 @@
     "@counterlab/concept-registry": "workspace:*",
     "@counterlab/contracts": "workspace:*",
     "openai": "6.46.0",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   }
 }

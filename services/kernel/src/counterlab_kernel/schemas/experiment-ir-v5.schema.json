@@ -215,7 +215,10 @@
           ],
           "additionalProperties": false
         }
-      ]
+      ],
+      "items": false,
+      "minItems": 2,
+      "maxItems": 2
     },
     "candidateExperiments": {
       "minItems": 1,
@@ -567,7 +570,10 @@
                 ],
                 "additionalProperties": false
               }
-            ]
+            ],
+            "items": false,
+            "minItems": 2,
+            "maxItems": 2
           },
           "inconclusiveConditionIds": {
             "minItems": 1,

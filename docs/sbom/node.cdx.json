@@ -371,17 +371,17 @@
     {
       "type": "library",
       "name": "zod",
-      "version": "4.4.3",
-      "purl": "pkg:npm/zod@4.4.3",
-      "bom-ref": "pkg:npm/zod@4.4.3",
+      "version": "4.6.6",
+      "purl": "pkg:npm/zod@4.6.6",
+      "bom-ref": "pkg:npm/zod@4.6.6",
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/zod/-/zod-4.4.3.tgz",
+          "url": "https://registry.npmjs.org/zod/-/zod-4.6.6.tgz",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "cad10d163209165d94c1882575eda37215b61f09b818914b0e249759d4eb25004837d15cca9ee7e0387124489634024c575fc1a967d6fe4920ef55037072724d"
+              "content": "e149b34141797f1bdf7181e56e30667a353ec3e85b0e7585c78692f24071ee73c11dc3b64aa3dba401bcb276dd83e5ec7b8a5179f47df2182316020c088fd484"
             }
           ]
         }
@@ -452,7 +452,7 @@
         "pkg:npm/openai@6.46.0",
         "pkg:npm/react-dom@19.2.7",
         "pkg:npm/react@19.2.7",
-        "pkg:npm/zod@4.4.3"
+        "pkg:npm/zod@4.6.6"
       ]
     },
     {
@@ -484,7 +484,7 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/zod@4.4.3",
+      "ref": "pkg:npm/zod@4.6.6",
       "dependsOn": []
     }
   ]
