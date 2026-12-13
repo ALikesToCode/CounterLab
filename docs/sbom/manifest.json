@@ -6,7 +6,7 @@
   "sourceCommit": "6f5513674e6db3a6222580121f4b5c11b2f53dda",
   "imageDigest": "sha256:8946edf3b5135bdb5ac578e3a212522badbc3001248338458fce27bb434122ca",
   "registryHash": "6606edcaa634aea681c80398938e2bf97eab5894093168c24ec07a7c21cdf882",
-  "bindingsHash": "e90ecd875b7c7566b3671acb3ec4f95425212469d2efec02554df4a74a066bec",
+  "bindingsHash": "0c7c7a5d51bf52931c1a44311f7eb2941568280ca541fec641dbce118b2c5e21",
   "documents": [
     {
       "id": "node-sbom",
@@ -42,7 +42,7 @@
       "sha256": "02f86c20d3e8e21eb5f44cf00bed06d573d0b3539a45e00726c4e0728618ae72",
       "generator": "syft 1.44.0 counterlab-runner:git-6f5513674e6db3a6222580121f4b5c11b2f53dda -o cyclonedx-json",
       "toolLockPath": "docs/sbom/tool-lock.json",
-      "toolLockSha256": "a80b273e8da8691c1c8695c7ccd351612ffcf69c9abb80a7768973dd210cef75"
+      "toolLockSha256": "fe06ab599ebf5feb05dbc53b7b13f2042af7c1e0879cc2c84e311c352d053d1f"
     }
   ],
   "normalization": {
