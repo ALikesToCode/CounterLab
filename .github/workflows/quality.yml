@@ -75,6 +75,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          bwrap --unshare-all --ro-bind /usr /usr --symlink usr/bin /bin --symlink usr/lib /lib --symlink usr/lib /lib64 /usr/bin/true
 
       - name: Run TypeScript authority and UI tests
         run: ./scripts/run-contained-pnpm.sh test:ts
