@@ -15,10 +15,10 @@
       "format": "CycloneDX",
       "specVersion": "1.6",
       "componentCount": 18,
-      "sha256": "fda1c90dac674b3e4f47b784d391aead570c812ed4d65f5ee724583b44590c30",
+      "sha256": "42f0c154891f22a7ab065faa35a9ad7d9f672844365777f61775e9be8866f4cf",
       "generator": "pnpm 11.13.1 sbom --lockfile-only --prod --sbom-format cyclonedx --sbom-spec-version 1.6",
       "toolLockPath": "pnpm-lock.yaml",
-      "toolLockSha256": "62ae6eacff94eb9b5002599a31bd2daca3ea77d07d7c5fc217fbc6f8cfd19621"
+      "toolLockSha256": "19414bf28af0293d9d5e8b5f80d5a8e2ed1c8cde9b2d85c956566a0851a4c741"
     },
     {
       "id": "python-sbom",

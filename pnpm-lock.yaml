@@ -14,10 +14,10 @@ importers:
     dependencies:
       openai:
         specifier: 6.46.0
-        version: 6.46.0(ws@8.23.0)(zod@4.4.3)
+        version: 6.46.0(ws@8.23.0)(zod@4.6.6)
       zod:
-        specifier: 4.4.3
-        version: 4.4.3
+        specifier: 4.6.6
+        version: 4.6.6
     devDependencies:
       "@types/node":
         specifier: 26.1.1
@@ -84,10 +84,10 @@ importers:
         version: 5.2.8
       "@json-render/core":
         specifier: 0.19.0
-        version: 0.19.0(zod@4.4.3)
+        version: 0.19.0(zod@4.6.6)
       "@json-render/react":
         specifier: 0.19.0
-        version: 0.19.0(react@19.2.7)(zod@4.4.3)
+        version: 0.19.0(react@19.2.7)(zod@4.6.6)
       hono:
         specifier: 4.13.16
         version: 4.13.16
@@ -145,10 +145,10 @@ importers:
         version: link:../contracts
       openai:
         specifier: 6.46.0
-        version: 6.46.0(ws@8.23.0)(zod@4.4.3)
+        version: 6.46.0(ws@8.23.0)(zod@4.6.6)
       zod:
-        specifier: 4.4.3
-        version: 4.4.3
+        specifier: 4.6.6
+        version: 4.6.6
 
   packages/boundary-map:
     dependencies:
@@ -171,8 +171,8 @@ importers:
         specifier: workspace:*
         version: link:../session-core
       zod:
-        specifier: 4.4.3
-        version: 4.4.3
+        specifier: 4.6.6
+        version: 4.6.6
 
   packages/concept-registry:
     dependencies:
@@ -189,8 +189,8 @@ importers:
   packages/contracts:
     dependencies:
       zod:
-        specifier: 4.4.3
-        version: 4.4.3
+        specifier: 4.6.6
+        version: 4.6.6
 
   packages/experiment-ir:
     dependencies:
@@ -198,8 +198,8 @@ importers:
         specifier: workspace:*
         version: link:../contracts
       zod:
-        specifier: 4.4.3
-        version: 4.4.3
+        specifier: 4.6.6
+        version: 4.6.6
 
   packages/experiment-scorer:
     dependencies:
@@ -210,8 +210,8 @@ importers:
         specifier: workspace:*
         version: link:../experiment-ir
       zod:
-        specifier: 4.4.3
-        version: 4.4.3
+        specifier: 4.6.6
+        version: 4.6.6
 
   packages/generative-ui-contracts:
     dependencies:
@@ -219,8 +219,8 @@ importers:
         specifier: workspace:*
         version: link:../contracts
       zod:
-        specifier: 4.4.3
-        version: 4.4.3
+        specifier: 4.6.6
+        version: 4.6.6
 
   packages/notebook-parser:
     dependencies:
@@ -249,8 +249,8 @@ importers:
         specifier: workspace:*
         version: link:../session-core
       zod:
-        specifier: 4.4.3
-        version: 4.4.3
+        specifier: 4.6.6
+        version: 4.6.6
 
   packages/proof-bundle:
     dependencies:
@@ -279,8 +279,8 @@ importers:
         specifier: workspace:*
         version: link:../scientific-engine-registry
       zod:
-        specifier: 4.4.3
-        version: 4.4.3
+        specifier: 4.6.6
+        version: 4.6.6
 
   packages/scientific-engine-registry:
     dependencies:
@@ -288,8 +288,8 @@ importers:
         specifier: workspace:*
         version: link:../session-core
       zod:
-        specifier: 4.4.3
-        version: 4.4.3
+        specifier: 4.6.6
+        version: 4.6.6
 
   packages/session-core:
     dependencies:
@@ -318,8 +318,8 @@ importers:
         specifier: 0.144.4
         version: 0.144.4
       zod:
-        specifier: 4.4.3
-        version: 4.4.3
+        specifier: 4.6.6
+        version: 4.6.6
     devDependencies:
       esbuild:
         specifier: 0.28.1
@@ -2609,10 +2609,10 @@ packages:
         integrity: sha512-rLfVLB4FgQneDr0dv1oddCVZmKjcJ6yX6mS4pU82Mq/Dt9a3cLZQ62pDBL4AUO+uVrCvtWz3ZFUL2HFAFJ/BXQ==,
       }
 
-  zod@4.4.3:
+  zod@4.6.6:
     resolution:
       {
-        integrity: sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ==,
+        integrity: sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==,
       }
 
 snapshots:
@@ -2940,13 +2940,13 @@ snapshots:
       "@jridgewell/resolve-uri": 3.1.2
       "@jridgewell/sourcemap-codec": 1.5.5
 
-  "@json-render/core@0.19.0(zod@4.4.3)":
+  "@json-render/core@0.19.0(zod@4.6.6)":
     dependencies:
-      zod: 4.4.3
+      zod: 4.6.6
 
-  "@json-render/react@0.19.0(react@19.2.7)(zod@4.4.3)":
+  "@json-render/react@0.19.0(react@19.2.7)(zod@4.6.6)":
     dependencies:
-      "@json-render/core": 0.19.0(zod@4.4.3)
+      "@json-render/core": 0.19.0(zod@4.6.6)
       react: 19.2.7
     transitivePeerDependencies:
       - zod
@@ -3449,10 +3449,10 @@ snapshots:
 
   obug@2.1.3: {}
 
-  openai@6.46.0(ws@8.23.0)(zod@4.4.3):
+  openai@6.46.0(ws@8.23.0)(zod@4.6.6):
     optionalDependencies:
       ws: 8.23.0
-      zod: 4.4.3
+      zod: 4.6.6
 
   parse5@8.0.1:
     dependencies:
@@ -3758,4 +3758,4 @@ snapshots:
       cookie: 1.1.1
       youch-core: 0.3.3
 
-  zod@4.4.3: {}
+  zod@4.6.6: {}

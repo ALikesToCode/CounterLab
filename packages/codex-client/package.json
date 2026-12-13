@@ -11,6 +11,6 @@
     "@counterlab/experiment-ir": "workspace:*",
     "@counterlab/generative-ui-contracts": "workspace:*",
     "@counterlab/session-core": "workspace:*",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   }
 }
