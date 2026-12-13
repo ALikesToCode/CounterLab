@@ -257,17 +257,17 @@
     {
       "type": "library",
       "name": "hono",
-      "version": "4.12.30",
-      "purl": "pkg:npm/hono@4.12.30",
-      "bom-ref": "pkg:npm/hono@4.12.30",
+      "version": "4.13.16",
+      "purl": "pkg:npm/hono@4.13.16",
+      "bom-ref": "pkg:npm/hono@4.13.16",
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/hono/-/hono-4.12.30.tgz",
+          "url": "https://registry.npmjs.org/hono/-/hono-4.13.16.tgz",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "7a69fe268263acdf584e94434b98adfd423648ef41004dfb4fa23777deb7471719f351bd038a6bd9265312289a88a6f3c7e34a460e4167cf5f08bee0089094a2"
+              "content": "00e2ce121beb57e887f76c570a716bff9fb72a33ca708df13fadd726d5f9b290279339cf7478a3948b144e98bbffd1215aaad309e930e5ce738752be62c570ec"
             }
           ]
         }
@@ -352,17 +352,17 @@
     {
       "type": "library",
       "name": "ws",
-      "version": "8.21.0",
-      "purl": "pkg:npm/ws@8.21.0",
-      "bom-ref": "pkg:npm/ws@8.21.0",
+      "version": "8.23.0",
+      "purl": "pkg:npm/ws@8.23.0",
+      "bom-ref": "pkg:npm/ws@8.23.0",
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/ws/-/ws-8.21.0.tgz",
+          "url": "https://registry.npmjs.org/ws/-/ws-8.23.0.tgz",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "56ca76f1bec345c8a6150bebaaed967a4df3d626310c25aa1d807c42c9e4fd2e117da090ccf18fc8136e563255ddc77a5222ad52da7ab0d33bee05afcdc087fa"
+              "content": "c029265fc40c3ab2a380ef075b65b20db4d219eaa4a1cc600f34bd891efdac401ec6dcbaff6ab38a5c77020f13a9ff72928a778ab2ca95ed0cb559f9aa3567a1"
             }
           ]
         }
@@ -448,7 +448,7 @@
         "pkg:npm/%40json-render/core@0.19.0",
         "pkg:npm/%40json-render/react@0.19.0",
         "pkg:npm/%40openai/codex@0.144.4",
-        "pkg:npm/hono@4.12.30",
+        "pkg:npm/hono@4.13.16",
         "pkg:npm/openai@6.46.0",
         "pkg:npm/react-dom@19.2.7",
         "pkg:npm/react@19.2.7",
@@ -456,13 +456,13 @@
       ]
     },
     {
-      "ref": "pkg:npm/hono@4.12.30",
+      "ref": "pkg:npm/hono@4.13.16",
       "dependsOn": []
     },
     {
       "ref": "pkg:npm/openai@6.46.0",
       "dependsOn": [
-        "pkg:npm/ws@8.21.0"
+        "pkg:npm/ws@8.23.0"
       ]
     },
     {
@@ -480,7 +480,7 @@
       "dependsOn": []
     },
     {
-      "ref": "pkg:npm/ws@8.21.0",
+      "ref": "pkg:npm/ws@8.23.0",
       "dependsOn": []
     },
     {

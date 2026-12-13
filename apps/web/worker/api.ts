@@ -1100,7 +1100,7 @@ function releaseIdentity(context: Context<AppBindings>):
       clientAssetCount: number;
       clientPublicAssetsSha256: string;
       clientPublicAssetCount: number;
-      viteVersion: "8.1.4";
+      viteVersion: "8.1.6";
       wranglerVersion: "4.110.0";
     }
   | { status: "unbound" } {
@@ -1176,7 +1176,7 @@ function releaseIdentity(context: Context<AppBindings>):
     !/^[1-9][0-9]*$/u.test(clientPublicAssetCountText) ||
     !Number.isSafeInteger(clientPublicAssetCount) ||
     clientPublicAssetCount > clientAssetCount ||
-    viteVersion !== "8.1.4" ||
+    viteVersion !== "8.1.6" ||
     wranglerVersion !== "4.110.0" ||
     workerVersionTag !== `git-${workerEvidenceCommit}`
   ) {

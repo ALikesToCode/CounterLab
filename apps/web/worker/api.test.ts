@@ -4419,7 +4419,7 @@ describe("Cloudflare Worker API", () => {
         COUNTERLAB_CLIENT_ASSET_COUNT: "27",
         COUNTERLAB_CLIENT_PUBLIC_ASSETS_SHA256: "4".repeat(64),
         COUNTERLAB_CLIENT_PUBLIC_ASSET_COUNT: "25",
-        COUNTERLAB_VITE_VERSION: "8.1.4",
+        COUNTERLAB_VITE_VERSION: "8.1.6",
         COUNTERLAB_WRANGLER_VERSION: "4.110.0",
         CF_VERSION_METADATA: {
           id: "11111111-2222-3333-4444-555555555555",
@@ -10976,7 +10976,7 @@ describe("Cloudflare Worker API", () => {
       COUNTERLAB_CLIENT_ASSET_COUNT: "27",
       COUNTERLAB_CLIENT_PUBLIC_ASSETS_SHA256: "4".repeat(64),
       COUNTERLAB_CLIENT_PUBLIC_ASSET_COUNT: "25",
-      COUNTERLAB_VITE_VERSION: "8.1.4",
+      COUNTERLAB_VITE_VERSION: "8.1.6",
       COUNTERLAB_WRANGLER_VERSION: "4.110.0",
       CF_VERSION_METADATA: {
         id: workerVersionId,
@@ -11012,7 +11012,7 @@ describe("Cloudflare Worker API", () => {
       clientAssetCount: 27,
       clientPublicAssetsSha256: "4".repeat(64),
       clientPublicAssetCount: 25,
-      viteVersion: "8.1.4",
+      viteVersion: "8.1.6",
       wranglerVersion: "4.110.0",
     });
 
@@ -11041,7 +11041,7 @@ describe("Cloudflare Worker API", () => {
       COUNTERLAB_CLIENT_ASSET_COUNT: "27",
       COUNTERLAB_CLIENT_PUBLIC_ASSETS_SHA256: "4".repeat(64),
       COUNTERLAB_CLIENT_PUBLIC_ASSET_COUNT: "25",
-      COUNTERLAB_VITE_VERSION: "8.1.4",
+      COUNTERLAB_VITE_VERSION: "8.1.6",
       COUNTERLAB_WRANGLER_VERSION: "4.110.0",
       CF_VERSION_METADATA: {
         id: workerVersionId,
@@ -11144,7 +11144,7 @@ describe("Cloudflare Worker API", () => {
         COUNTERLAB_CLIENT_ASSET_COUNT: "27",
         COUNTERLAB_CLIENT_PUBLIC_ASSETS_SHA256: "4".repeat(64),
         COUNTERLAB_CLIENT_PUBLIC_ASSET_COUNT: "25",
-        COUNTERLAB_VITE_VERSION: "8.1.4",
+        COUNTERLAB_VITE_VERSION: "8.1.6",
         COUNTERLAB_WRANGLER_VERSION: "4.110.0",
         CF_VERSION_METADATA: {
           id: workerVersionId,
