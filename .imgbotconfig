@@ -1,0 +1,3 @@
+{
+  "ignoredFiles": ["counterlab-black-box-audit/**", "docs/audits/**"]
+}
