@@ -92,7 +92,7 @@
           "authorityId": "counterlab-mutation-matrix",
           "exactVersion": "2.0.0",
           "integrityEvidenceId": "internal-mutations-integrity-v2",
-          "integrityHash": "46c14483cd8c40c009d77694c60419ac09e1dc92e98ed0cd9adce2d522a3ffcf",
+          "integrityHash": "a7893ac4c0280bdf092d38004207245457aa2456e9ca0926c0ad979271a8be16",
           "validationEvidenceIds": [
             "ml-row-order-invariance-v1"
           ],
@@ -195,7 +195,7 @@
           "authorityId": "counterlab-mutation-matrix",
           "exactVersion": "2.0.0",
           "integrityEvidenceId": "internal-mutations-integrity-v2",
-          "integrityHash": "46c14483cd8c40c009d77694c60419ac09e1dc92e98ed0cd9adce2d522a3ffcf",
+          "integrityHash": "a7893ac4c0280bdf092d38004207245457aa2456e9ca0926c0ad979271a8be16",
           "validationEvidenceIds": [
             "ml-row-order-invariance-v1"
           ],
