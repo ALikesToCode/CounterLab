@@ -176,7 +176,7 @@ function buildContainerBubblewrapBase(options: {
       "usr/lib",
       "/lib",
       "--symlink",
-      "usr/lib",
+      "usr/lib64",
       "/lib64",
       "--dir",
       "/etc",
