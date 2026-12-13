@@ -237,7 +237,7 @@
       "id": "requirements-build-lock",
       "kind": "lockfile",
       "path": "requirements.build.lock.txt",
-      "sha256": "3f81fa90d6adf1e490ab6d104f824f1aabc7d2405be81c9f25be89195d434301",
+      "sha256": "1f657327b2df81d23bddcbe712abb0026c19c7d96c69569b58162ca90a85f6b3",
       "status": "VERIFIED",
       "limitations": [
         "Resolved for CPython 3.13.14 on Linux amd64."

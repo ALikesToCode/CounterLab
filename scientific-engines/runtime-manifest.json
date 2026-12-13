@@ -61,7 +61,7 @@
   },
   "resourceLimitProfileId": "runner-resource-limits-v1",
   "lockHashes": {
-    "requirements-build-lock": "3f81fa90d6adf1e490ab6d104f824f1aabc7d2405be81c9f25be89195d434301",
+    "requirements-build-lock": "1f657327b2df81d23bddcbe712abb0026c19c7d96c69569b58162ca90a85f6b3",
     "requirements-runner-lock": "d1733be5514921a62525b57c44b1c5f4939a5dd959f34b008fc171a17434c228",
     "requirements-sbom-lock": "ed6a8ddfde42de85504e8e5ff5f2df7e20b02a03ff6d0bd9c70beefad4ebc3c0",
     "pnpm-lock": "d1faf4c945f340c605f882f5e508698fc2a537d24f8af65a8c67df79176d73a8",
