@@ -15,11 +15,11 @@
     "audience": "ML learners and instructors who need to test what a notebook result actually supports",
     "devpostCopy": {
       "path": "docs/DEVPOST_COPY.md",
-      "sha256": "c1d3822f0d35b163255e14b0052e9c6430d798c7614119ae21e0a0a727ff0357"
+      "sha256": "960cdfc89439cf788e31dabfd5f2accebb7e4a5c3bf6c5ba6f27c844a3ddf2a3"
     },
     "readme": {
       "path": "README.md",
-      "sha256": "b39cd4573e3f1413fcd59fca9e466f43f77488faba582d2f308c22c8ffaba46a"
+      "sha256": "ce75698d5e142d653a3482f8a9207ee95340b1ba9851349e3c9f5733fbfa3b4a"
     },
     "license": {
       "identifier": "MIT",

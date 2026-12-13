@@ -66,7 +66,7 @@
           "authorityId": "counterlab-independent-fixtures",
           "exactVersion": "2.0.0",
           "integrityEvidenceId": "internal-oracle-integrity-v2",
-          "integrityHash": "332a3580bf373e7dddf401869eddadf09fc4acd74de447799b3dd73bae20525d",
+          "integrityHash": "7109979d11236f74a2024369a1c5dd79dfacd88d0d8637fdb03a3606b5247d0c",
           "validationEvidenceIds": [
             "ml-independent-fixtures-v2"
           ],
@@ -81,7 +81,7 @@
           "authorityId": "counterlab-signed-result-renderer",
           "exactVersion": "2.0.0",
           "integrityEvidenceId": "internal-renderer-integrity-v2",
-          "integrityHash": "a149646eed2d1dd205cc51a7603750457dc96889ff4a96c41a9e83cd366741d5",
+          "integrityHash": "e077772fa7dae1197042d719b4d10a3f1bbaa2bbe5cf315cda2d8e80c266fe89",
           "validationEvidenceIds": [
             "signed-result-binding-v2"
           ],
@@ -92,7 +92,7 @@
           "authorityId": "counterlab-mutation-matrix",
           "exactVersion": "2.0.0",
           "integrityEvidenceId": "internal-mutations-integrity-v2",
-          "integrityHash": "be04167f9ef58068b3911f93bcc80d2dce2f1036ff8e4fd0adc8418fa94ead6c",
+          "integrityHash": "84d37f2a96f8c3968a2afc786d9ff95fe580ca54b6042dd1b26739140c823406",
           "validationEvidenceIds": [
             "ml-row-order-invariance-v1"
           ],
@@ -169,7 +169,7 @@
           "authorityId": "counterlab-independent-fixtures",
           "exactVersion": "2.0.0",
           "integrityEvidenceId": "internal-oracle-integrity-v2",
-          "integrityHash": "332a3580bf373e7dddf401869eddadf09fc4acd74de447799b3dd73bae20525d",
+          "integrityHash": "7109979d11236f74a2024369a1c5dd79dfacd88d0d8637fdb03a3606b5247d0c",
           "validationEvidenceIds": [
             "ml-independent-fixtures-v2"
           ],
@@ -184,7 +184,7 @@
           "authorityId": "counterlab-signed-result-renderer",
           "exactVersion": "2.0.0",
           "integrityEvidenceId": "internal-renderer-integrity-v2",
-          "integrityHash": "a149646eed2d1dd205cc51a7603750457dc96889ff4a96c41a9e83cd366741d5",
+          "integrityHash": "e077772fa7dae1197042d719b4d10a3f1bbaa2bbe5cf315cda2d8e80c266fe89",
           "validationEvidenceIds": [
             "signed-result-binding-v2"
           ],
@@ -195,7 +195,7 @@
           "authorityId": "counterlab-mutation-matrix",
           "exactVersion": "2.0.0",
           "integrityEvidenceId": "internal-mutations-integrity-v2",
-          "integrityHash": "be04167f9ef58068b3911f93bcc80d2dce2f1036ff8e4fd0adc8418fa94ead6c",
+          "integrityHash": "84d37f2a96f8c3968a2afc786d9ff95fe580ca54b6042dd1b26739140c823406",
           "validationEvidenceIds": [
             "ml-row-order-invariance-v1"
           ],
