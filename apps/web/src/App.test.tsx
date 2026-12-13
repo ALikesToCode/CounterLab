@@ -1079,6 +1079,9 @@ async function openSampleModelDuel(user: ReturnType<typeof userEvent.setup>) {
   await user.click(
     screen.getByRole("button", { name: /compare two explanations/i }),
   );
+  await screen.findByRole("heading", {
+    name: /does your current explanation capture what you mean/i,
+  });
 }
 
 describe("CounterLab judged flow", () => {
@@ -1561,7 +1564,7 @@ describe("CounterLab judged flow", () => {
     await openLiveSetup(user);
 
     await user.upload(
-      screen.getByLabelText(/attach a supported notebook/i),
+      await screen.findByLabelText(/attach a supported notebook/i),
       new File(["not-json"], "broken.ipynb", {
         type: "application/json",
       }),
@@ -1592,7 +1595,7 @@ describe("CounterLab judged flow", () => {
     await openLiveSetup(user);
 
     await user.upload(
-      screen.getByLabelText(/attach a supported notebook/i),
+      await screen.findByLabelText(/attach a supported notebook/i),
       new File(["{}"], unsupportedArtifact.fileName, {
         type: "application/json",
       }),
@@ -1822,7 +1825,7 @@ describe("CounterLab judged flow", () => {
       await screen.findByRole("heading", { name: "Test my notebook" }),
     ).toBeInTheDocument();
     expect(
-      screen.getByText(/live notebook lessons are not set up/i),
+      await screen.findByText(/live notebook lessons are not set up/i),
     ).toBeInTheDocument();
     expect(screen.getByText(/nothing was sent/i)).toBeInTheDocument();
     expect(document.body).not.toHaveTextContent(/OPENAI|GPT-|https?:\/\//i);
@@ -1844,7 +1847,7 @@ describe("CounterLab judged flow", () => {
         type: "application/json",
       }),
     );
-    const liveClaim = screen.getByLabelText(/your claim/i);
+    const liveClaim = await screen.findByLabelText(/your claim/i);
     await user.clear(liveClaim);
     await user.type(
       liveClaim,
@@ -1890,7 +1893,7 @@ describe("CounterLab judged flow", () => {
     expect(
       (await screen.findAllByText(uploadedArtifact.fileName)).length,
     ).toBeGreaterThan(0);
-    const liveClaim = screen.getByLabelText(/your claim/i);
+    const liveClaim = await screen.findByLabelText(/your claim/i);
     await user.clear(liveClaim);
     await user.type(
       liveClaim,
@@ -1950,7 +1953,9 @@ describe("CounterLab judged flow", () => {
     await user.click(
       screen.getByRole("button", { name: /yes, this captures my view/i }),
     );
-    await user.click(screen.getByRole("radio", { name: /remain near 98/i }));
+    await user.click(
+      await screen.findByRole("radio", { name: /remain near 98/i }),
+    );
     await user.click(
       screen.getByRole("button", { name: /seal my prediction/i }),
     );
@@ -2203,6 +2208,11 @@ describe("CounterLab judged flow", () => {
           name: /revise in a new investigation/i,
         }),
       );
+      await vi.waitFor(() =>
+        expect(
+          screen.getByRole("button", { name: /compare two explanations/i }),
+        ).toBeEnabled(),
+      );
       await user.click(
         screen.getByRole("button", { name: /compare two explanations/i }),
       );
@@ -2236,7 +2246,9 @@ describe("CounterLab judged flow", () => {
           name: /yes, this captures my view/i,
         }),
       );
-      await user.click(screen.getByRole("radio", { name: /remain near 98/i }));
+      await user.click(
+        await screen.findByRole("radio", { name: /remain near 98/i }),
+      );
       await user.click(
         screen.getByRole("button", { name: /seal my prediction/i }),
       );
@@ -3765,7 +3777,9 @@ describe("CounterLab judged flow", () => {
     await user.click(
       screen.getByRole("button", { name: /yes, this captures my view/i }),
     );
-    await user.click(screen.getByRole("radio", { name: /remain near 98/i }));
+    await user.click(
+      await screen.findByRole("radio", { name: /remain near 98/i }),
+    );
     await user.click(
       screen.getByRole("button", { name: /seal my prediction/i }),
     );
@@ -3794,7 +3808,9 @@ describe("CounterLab judged flow", () => {
     await user.click(
       screen.getByRole("button", { name: /yes, this captures my view/i }),
     );
-    await user.click(screen.getByRole("radio", { name: /remain near 98/i }));
+    await user.click(
+      await screen.findByRole("radio", { name: /remain near 98/i }),
+    );
     await user.click(
       screen.getByRole("button", { name: /seal my prediction/i }),
     );

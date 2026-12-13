@@ -3,7 +3,7 @@
   "evidenceId": "internal-mutations-integrity-v2",
   "kind": "integrity",
   "files": {
-    "apps/web/src/App.test.tsx": "5529613afd95b5c04ba89512cf0890ebc99a8eac2f9eab1ecbaaafa50016d5e7",
+    "apps/web/src/App.test.tsx": "8481c8db72f9bc7191e81cfa4cb3b1176d648cff1a48438ba86d015c93c95859",
     "apps/web/src/api.test.ts": "9f51b7e7dbfe19472d043b21d81ea1b280fcbee9e41733bf3888fdc9549ced43",
     "apps/web/src/components/generative-ui/BoundaryMapBlock.test.tsx": "fa109031bc7a1a5d9e2f1c0e3291d3c66c96c25a42e3f7637cad7db1e768b527",
     "apps/web/src/components/generative-ui/TrustedLabSceneRenderer.test.tsx": "1503941c3971e2ccdc6853807df4a060b172f7971a63f87ecd2642f8308a2551",
