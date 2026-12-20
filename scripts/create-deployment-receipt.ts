@@ -239,7 +239,7 @@ export function assertActiveWorkerReleaseBindings(
     clientAssetCount: number;
     clientPublicAssetsSha256: string;
     clientPublicAssetCount: number;
-    viteVersion: "8.1.6";
+    viteVersion: "8.1.7";
     wranglerVersion: "4.110.0";
   },
 ): asserts bindings is Array<Record<string, unknown>> {

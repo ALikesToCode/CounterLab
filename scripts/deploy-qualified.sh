@@ -389,7 +389,7 @@ assert_frozen_worker_release() {
     echo "The frozen Worker manifest bytes changed." >&2
     return 2
   }
-  [[ "$("${VITE}" --version)" == "${OBSERVED_VITE_VERSION}" && "${FROZEN_VITE_VERSION}" == "8.1.6" ]] || {
+  [[ "$("${VITE}" --version)" == "${OBSERVED_VITE_VERSION}" && "${FROZEN_VITE_VERSION}" == "8.1.7" ]] || {
     echo "The frozen Vite toolchain changed." >&2
     return 2
   }

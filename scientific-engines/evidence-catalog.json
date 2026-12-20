@@ -185,7 +185,7 @@
       "id": "internal-mutations-integrity-v2",
       "kind": "integrity",
       "path": "scientific-engines/fixtures/validation/internal-mutations-integrity-v2.json",
-      "sha256": "a7893ac4c0280bdf092d38004207245457aa2456e9ca0926c0ad979271a8be16",
+      "sha256": "1699d29ae40f8005fe91b29560f5f8c87ff440bf26d096520c676bde806e9d39",
       "status": "VERIFIED",
       "limitations": []
     },
@@ -277,7 +277,7 @@
       "id": "pnpm-lock",
       "kind": "lockfile",
       "path": "pnpm-lock.yaml",
-      "sha256": "19414bf28af0293d9d5e8b5f80d5a8e2ed1c8cde9b2d85c956566a0851a4c741",
+      "sha256": "6146dd17e9e306f655c2dc1254ed7df886483ed6ed90d00cacc2e9fca8451480",
       "status": "VERIFIED",
       "limitations": []
     },
@@ -315,7 +315,7 @@
       "id": "sbom-manifest-v1",
       "kind": "sbom_manifest",
       "path": "docs/sbom/manifest.json",
-      "sha256": "ad8a41826343fd322ef6f341bb4a041c951393643dcbc5bbd8e7c88ea949085a",
+      "sha256": "ad877ebefc519ff1ed730166be5d2166e0fe6fdd80c4ba037e21f5e849d48664",
       "status": "VERIFIED",
       "limitations": [
         "Vulnerability findings remain a separate release artifact."

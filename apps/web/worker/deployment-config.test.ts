@@ -927,7 +927,7 @@ describe("Cloudflare static asset routing", () => {
         clientAssetCount: 27,
         clientPublicAssetsSha256: "7".repeat(64),
         clientPublicAssetCount: 25,
-        viteVersion: "8.1.6",
+        viteVersion: "8.1.7",
         wranglerVersion: "4.110.0",
       }).vars,
     ).toEqual(
@@ -939,7 +939,7 @@ describe("Cloudflare static asset routing", () => {
         COUNTERLAB_CLIENT_ASSET_COUNT: "27",
         COUNTERLAB_CLIENT_PUBLIC_ASSETS_SHA256: "7".repeat(64),
         COUNTERLAB_CLIENT_PUBLIC_ASSET_COUNT: "25",
-        COUNTERLAB_VITE_VERSION: "8.1.6",
+        COUNTERLAB_VITE_VERSION: "8.1.7",
         COUNTERLAB_WRANGLER_VERSION: "4.110.0",
       }),
     );

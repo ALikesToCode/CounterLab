@@ -145,7 +145,7 @@
     },
     "viteVersion": {
       "type": "string",
-      "const": "8.1.6"
+      "const": "8.1.7"
     },
     "wranglerVersion": {
       "type": "string",

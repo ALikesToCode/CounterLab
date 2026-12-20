@@ -431,7 +431,7 @@ describe("deployment receipt schema", () => {
       clientAssetCount: 9,
       clientPublicAssetsSha256: "9".repeat(64),
       clientPublicAssetCount: 7,
-      viteVersion: "8.1.6",
+      viteVersion: "8.1.7",
       wranglerVersion: "4.110.0",
       dryRunSha256: "7".repeat(64),
       dryRunFileCount: 1,
