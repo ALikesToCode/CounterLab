@@ -17,7 +17,7 @@ const hash = (value: Buffer | string): string =>
   createHash("sha256").update(value).digest("hex");
 
 const observedVersions = {
-  observedViteVersion: "vite/8.1.6 linux-x64 node-v26.4.0",
+  observedViteVersion: "vite/8.1.7 linux-x64 node-v26.4.0",
   observedWranglerVersion: "4.110.0",
 } as const;
 
@@ -63,7 +63,7 @@ describe("frozen Worker release manifest", () => {
     expect(manifest).toEqual(
       expect.objectContaining({
         classification: "PROCESS_BOUND_PARTIAL",
-        viteVersion: "8.1.6",
+        viteVersion: "8.1.7",
         wranglerVersion: "4.110.0",
       }),
     );
@@ -163,13 +163,13 @@ describe("frozen Worker release manifest", () => {
         vite: observedVersions.observedViteVersion,
         wrangler: observedVersions.observedWranglerVersion,
       }),
-    ).toEqual({ vite: "8.1.6", wrangler: "4.110.0" });
+    ).toEqual({ vite: "8.1.7", wrangler: "4.110.0" });
 
     for (const drift of [
       { vite: "vite/8.1.5 linux-x64 node-v26.4.0", wrangler: "4.110.0" },
-      { vite: "vite/8.1.6 linux-x64 node-v26.4.0", wrangler: "4.111.0" },
-      { vite: "vite 8.1.6", wrangler: "4.110.0" },
-      { vite: "8.1.6", wrangler: "wrangler 4.110.0" },
+      { vite: "vite/8.1.7 linux-x64 node-v26.4.0", wrangler: "4.111.0" },
+      { vite: "vite 8.1.7", wrangler: "4.110.0" },
+      { vite: "8.1.7", wrangler: "wrangler 4.110.0" },
     ]) {
       expect(() => observedPinnedBuildToolVersions(drift)).toThrow();
     }
@@ -191,7 +191,7 @@ describe("frozen Worker release manifest", () => {
     expect(() =>
       frozenWorkerReleaseManifest({
         ...base,
-        observedViteVersion: "8.1.6",
+        observedViteVersion: "8.1.7",
         observedWranglerVersion: "4.111.0",
       }),
     ).toThrow();
@@ -211,7 +211,7 @@ describe("frozen Worker release manifest", () => {
         clientAssetCount: manifest.clientAssetCount,
         clientPublicAssetsSha256: manifest.clientPublicAssetsSha256,
         clientPublicAssetCount: manifest.clientPublicAssetCount,
-        viteVersion: "8.1.6",
+        viteVersion: "8.1.7",
         wranglerVersion: "4.110.0",
       }),
     );

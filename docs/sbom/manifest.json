@@ -6,7 +6,7 @@
   "sourceCommit": "6f5513674e6db3a6222580121f4b5c11b2f53dda",
   "imageDigest": "sha256:8946edf3b5135bdb5ac578e3a212522badbc3001248338458fce27bb434122ca",
   "registryHash": "6606edcaa634aea681c80398938e2bf97eab5894093168c24ec07a7c21cdf882",
-  "bindingsHash": "464511e3e2473311a2528a5e53649bb161687b7e74b2449e3b76d0bd6ae46079",
+  "bindingsHash": "eaac199fc1f7ba941dac5312e7e4e108b19d94978055c1ffce1d16a035ba5ad2",
   "documents": [
     {
       "id": "node-sbom",
@@ -18,7 +18,7 @@
       "sha256": "42f0c154891f22a7ab065faa35a9ad7d9f672844365777f61775e9be8866f4cf",
       "generator": "pnpm 11.13.1 sbom --lockfile-only --prod --sbom-format cyclonedx --sbom-spec-version 1.6",
       "toolLockPath": "pnpm-lock.yaml",
-      "toolLockSha256": "19414bf28af0293d9d5e8b5f80d5a8e2ed1c8cde9b2d85c956566a0851a4c741"
+      "toolLockSha256": "6146dd17e9e306f655c2dc1254ed7df886483ed6ed90d00cacc2e9fca8451480"
     },
     {
       "id": "python-sbom",

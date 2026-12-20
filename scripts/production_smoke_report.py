@@ -297,7 +297,7 @@ def validate_report(report: dict[str, Any]) -> dict[str, Any]:
                 != "PROCESS_BOUND_PARTIAL"
             ):
                 raise ValueError("worker artifact classification is invalid")
-            if deployment["viteVersion"] != "8.1.6":
+            if deployment["viteVersion"] != "8.1.7":
                 raise ValueError("Vite version is invalid")
             if deployment["wranglerVersion"] != "4.110.0":
                 raise ValueError("Wrangler version is invalid")

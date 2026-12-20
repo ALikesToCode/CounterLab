@@ -56,7 +56,7 @@ def _deployment_identity(**overrides: object) -> dict[str, object]:
         "client_asset_count": 27,
         "client_public_assets_sha256": "4" * 64,
         "client_public_asset_count": 25,
-        "vite_version": "8.1.6",
+        "vite_version": "8.1.7",
         "wrangler_version": "4.110.0",
         "deployment_receipt_sha256": "e" * 64,
     }
@@ -202,7 +202,7 @@ def _deployment_receipt() -> dict[str, object]:
         "clientAssetCount": 8,
         "clientPublicAssetsSha256": "8" * 64,
         "clientPublicAssetCount": 6,
-        "viteVersion": "8.1.6",
+        "viteVersion": "8.1.7",
         "wranglerVersion": "4.110.0",
         "dryRunSha256": "6" * 64,
         "dryRunFileCount": 1,
@@ -312,7 +312,7 @@ def test_control_plane_validators_bind_exact_release_and_maintenance_state() -> 
     client_asset_count = 27
     public_assets = "4" * 64
     public_asset_count = 25
-    vite_version = "8.1.6"
+    vite_version = "8.1.7"
     wrangler_version = "4.110.0"
     generation_isolation_evidence = "5" * 64
     generation_isolation_probe = "6" * 64

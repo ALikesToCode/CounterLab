@@ -3,8 +3,8 @@
   "environmentId": "counterlab-runner-linux-amd64-v2",
   "environmentKind": "local_candidate",
   "generatedAt": "2026-07-18T18:48:30Z",
-  "authorityHash": "4958cb4773d624c4fed98548e4141e5508baf3d35e8b420b450345068f699bfc",
-  "snapshotFileSha256": "c481e96f2d6d83aa0cdc0e9025e63531886459661607f0f2b519a6fb64f1a951",
+  "authorityHash": "5197c1aee97ac2f964db5fb6e1cd578a79816541aba47f152eac45311d540030",
+  "snapshotFileSha256": "650f7863d35cb137a98779b143a4f7be1d658736fece7eba2ea74fe4dc8adf59",
   "registryHash": "6606edcaa634aea681c80398938e2bf97eab5894093168c24ec07a7c21cdf882",
-  "bindingsHash": "464511e3e2473311a2528a5e53649bb161687b7e74b2449e3b76d0bd6ae46079"
+  "bindingsHash": "eaac199fc1f7ba941dac5312e7e4e108b19d94978055c1ffce1d16a035ba5ad2"
 }
