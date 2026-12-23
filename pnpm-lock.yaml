@@ -89,8 +89,8 @@ importers:
         specifier: 0.19.0
         version: 0.19.0(react@19.2.7)(zod@4.6.6)
       hono:
-        specifier: 4.13.16
-        version: 4.13.16
+        specifier: 4.13.26
+        version: 4.13.26
       react:
         specifier: 19.2.7
         version: 19.2.7
@@ -1890,10 +1890,10 @@ packages:
     engines: { node: ^8.16.0 || ^10.6.0 || >=11.0.0 }
     os: [darwin]
 
-  hono@4.13.16:
+  hono@4.13.26:
     resolution:
       {
-        integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==,
+        integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==,
       }
     engines: { node: ">=16.9.0" }
 
@@ -3329,7 +3329,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  hono@4.13.16: {}
+  hono@4.13.26: {}
 
   html-encoding-sniffer@6.0.0:
     dependencies:
