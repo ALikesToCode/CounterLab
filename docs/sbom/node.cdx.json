@@ -257,17 +257,17 @@
     {
       "type": "library",
       "name": "hono",
-      "version": "4.13.16",
-      "purl": "pkg:npm/hono@4.13.16",
-      "bom-ref": "pkg:npm/hono@4.13.16",
+      "version": "4.13.26",
+      "purl": "pkg:npm/hono@4.13.26",
+      "bom-ref": "pkg:npm/hono@4.13.26",
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/hono/-/hono-4.13.16.tgz",
+          "url": "https://registry.npmjs.org/hono/-/hono-4.13.26.tgz",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "00e2ce121beb57e887f76c570a716bff9fb72a33ca708df13fadd726d5f9b290279339cf7478a3948b144e98bbffd1215aaad309e930e5ce738752be62c570ec"
+              "content": "54716b41f03af616b72746e9c59d0fd06828295bfabcc1fa9268580b98e659f46b0eddf3e46b2947b52b092c8301ceb7ade23d56fb1f756bcf5178f3354df161"
             }
           ]
         }
@@ -448,7 +448,7 @@
         "pkg:npm/%40json-render/core@0.19.0",
         "pkg:npm/%40json-render/react@0.19.0",
         "pkg:npm/%40openai/codex@0.144.4",
-        "pkg:npm/hono@4.13.16",
+        "pkg:npm/hono@4.13.26",
         "pkg:npm/openai@6.46.0",
         "pkg:npm/react-dom@19.2.7",
         "pkg:npm/react@19.2.7",
@@ -456,7 +456,7 @@
       ]
     },
     {
-      "ref": "pkg:npm/hono@4.13.16",
+      "ref": "pkg:npm/hono@4.13.26",
       "dependsOn": []
     },
     {
