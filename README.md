@@ -469,7 +469,13 @@ success.
 
 ## License and attribution
 
-CounterLab is licensed under the [MIT License](LICENSE). It uses React, Vite,
+CounterLab is source-available, not open source: free for noncommercial use, no AI
+training, and no rights for Anthropic, OpenAI, Google or Meta. See [LICENSE](LICENSE).
+Versions published before this change stay under the MIT License, and so does the
+`counterlab-kernel` 0.1.0 package (`services/kernel/src`), whose released wheel carries
+[its own license file](scientific-engines/licenses/counterlab-kernel-0.1.0/LICENSE).
+
+CounterLab uses React, Vite,
 Cloudflare Workers/D1/R2, Hono, Zod, OpenAI's JavaScript SDK and Codex CLI,
 pandas, NumPy, scikit-learn, Jupyter nbformat, Vitest, Pytest, and Playwright
 under their respective licenses. Customer data is entirely synthetic.

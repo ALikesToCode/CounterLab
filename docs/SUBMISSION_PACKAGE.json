@@ -19,13 +19,13 @@
     },
     "readme": {
       "path": "README.md",
-      "sha256": "ce75698d5e142d653a3482f8a9207ee95340b1ba9851349e3c9f5733fbfa3b4a"
+      "sha256": "2801dc749772e2cea71406a7c1f797ab1b3f4a893dd7213badef89dbb05b03c4"
     },
     "license": {
-      "identifier": "MIT",
+      "identifier": "LicenseRef-MIT-NoAI-NC-1.0",
       "evidence": {
         "path": "LICENSE",
-        "sha256": "4280a28f28fccb8e7653bbd5ecf70470d4a269849b13e60a6d490204cd476cd1"
+        "sha256": "d1d8682d9fb717aef984cf1d6f3fc8fb36b2b5ffa00abc44eaedd1cbe37a6a95"
       }
     }
   },

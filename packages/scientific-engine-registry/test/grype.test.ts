@@ -369,96 +369,101 @@ describe("Grype vulnerability report summarization", () => {
     ).toThrow(/embedded manifest or config contradicts/i);
   });
 
-  it("validates the complete untagged source-bound OCI archive identity", () => {
-    const labels = {
-      "io.counterlab.source-tree-sha256": sha("2"),
-      "org.opencontainers.image.licenses": "MIT",
-      "org.opencontainers.image.revision": "3".repeat(40),
-      "org.opencontainers.image.source":
-        "https://github.com/ALikesToCode/CounterLab",
-    };
-    const config = Buffer.from(
-      JSON.stringify({
-        architecture: "amd64",
-        os: "linux",
-        config: { Labels: labels },
-      }),
-    );
-    const imageDigest = `sha256:${createHash("sha256")
-      .update(config)
-      .digest("hex")}`;
-    const manifest = Buffer.from(
-      JSON.stringify({
-        schemaVersion: 2,
+  it.each(["MIT", "LicenseRef-MIT-NoAI-NC-1.0 AND MIT"])(
+    "validates the complete untagged source-bound OCI archive identity (%s)",
+    (license) => {
+      const labels = {
+        "io.counterlab.source-tree-sha256": sha("2"),
+        "org.opencontainers.image.licenses": license,
+        "org.opencontainers.image.revision": "3".repeat(40),
+        "org.opencontainers.image.source":
+          "https://github.com/ALikesToCode/CounterLab",
+      };
+      const config = Buffer.from(
+        JSON.stringify({
+          architecture: "amd64",
+          os: "linux",
+          config: { Labels: labels },
+        }),
+      );
+      const imageDigest = `sha256:${createHash("sha256")
+        .update(config)
+        .digest("hex")}`;
+      const manifest = Buffer.from(
+        JSON.stringify({
+          schemaVersion: 2,
+          mediaType: "application/vnd.oci.image.manifest.v1+json",
+          config: {
+            mediaType: "application/vnd.oci.image.config.v1+json",
+            digest: imageDigest,
+            size: config.byteLength,
+          },
+          layers: [],
+        }),
+      );
+      const manifestDigest = `sha256:${createHash("sha256")
+        .update(manifest)
+        .digest("hex")}`;
+      const archive = structuredClone(raw);
+      archive.source.target = {
+        ...archive.source.target,
+        userInput: "<COUNTERLAB_REPO_ROOT>/releases/runner.oci.tar",
+        imageID: imageDigest,
+        manifestDigest,
         mediaType: "application/vnd.oci.image.manifest.v1+json",
-        config: {
-          mediaType: "application/vnd.oci.image.config.v1+json",
-          digest: imageDigest,
-          size: config.byteLength,
-        },
-        layers: [],
-      }),
-    );
-    const manifestDigest = `sha256:${createHash("sha256")
-      .update(manifest)
-      .digest("hex")}`;
-    const archive = structuredClone(raw);
-    archive.source.target = {
-      ...archive.source.target,
-      userInput: "<COUNTERLAB_REPO_ROOT>/releases/runner.oci.tar",
-      imageID: imageDigest,
-      manifestDigest,
-      mediaType: "application/vnd.oci.image.manifest.v1+json",
-      tags: [],
-      repoDigests: [],
-      architecture: "",
-      os: "",
-      labels,
-      manifest: manifest.toString("base64"),
-      config: config.toString("base64"),
-    };
-    const binding = {
-      normalizedUserInput: "<COUNTERLAB_REPO_ROOT>/releases/runner.oci.tar",
-      imageDigest,
-      manifestDigest,
-      sourceCommit: "3".repeat(40),
-      sourceTreeSha256: sha("2"),
-      sourceUrl: "https://github.com/ALikesToCode/CounterLab" as const,
-      platform: { architecture: "amd64" as const, os: "linux" as const },
-    };
+        tags: [],
+        repoDigests: [],
+        architecture: "",
+        os: "",
+        labels,
+        manifest: manifest.toString("base64"),
+        config: config.toString("base64"),
+      };
+      const binding = {
+        normalizedUserInput: "<COUNTERLAB_REPO_ROOT>/releases/runner.oci.tar",
+        imageDigest,
+        manifestDigest,
+        sourceCommit: "3".repeat(40),
+        sourceTreeSha256: sha("2"),
+        sourceUrl: "https://github.com/ALikesToCode/CounterLab" as const,
+        platform: { architecture: "amd64" as const, os: "linux" as const },
+      };
 
-    expect(() => assertGrypeOciArchiveBinding(archive, binding)).not.toThrow();
-    expect(() =>
-      assertGrypeOciArchiveBinding(
-        {
-          ...archive,
-          source: {
-            ...archive.source,
-            target: { ...archive.source.target, tags: ["unexpected:tag"] },
+      expect(() =>
+        assertGrypeOciArchiveBinding(archive, binding),
+      ).not.toThrow();
+      expect(() =>
+        assertGrypeOciArchiveBinding(
+          {
+            ...archive,
+            source: {
+              ...archive.source,
+              target: { ...archive.source.target, tags: ["unexpected:tag"] },
+            },
           },
-        },
-        binding,
-      ),
-    ).toThrow(/exact untagged source-bound OCI archive/i);
-    expect(() =>
-      assertGrypeOciArchiveBinding(
-        {
-          ...archive,
-          source: {
-            ...archive.source,
-            target: { ...archive.source.target, architecture: "amd64" },
+          binding,
+        ),
+      ).toThrow(/exact untagged source-bound OCI archive/i);
+      expect(() =>
+        assertGrypeOciArchiveBinding(
+          {
+            ...archive,
+            source: {
+              ...archive.source,
+              target: { ...archive.source.target, architecture: "amd64" },
+            },
           },
-        },
-        binding,
-      ),
-    ).toThrow(/exact untagged source-bound OCI archive/i);
-    expect(() =>
-      assertGrypeOciArchiveBinding(archive, {
-        ...binding,
-        sourceCommit: "4".repeat(40),
-      }),
-    ).toThrow(/exact untagged source-bound OCI archive/i);
-  });
+          binding,
+        ),
+      ).toThrow(/exact untagged source-bound OCI archive/i);
+      expect(() =>
+        assertGrypeOciArchiveBinding(archive, {
+          ...binding,
+          sourceCommit: "4".repeat(40),
+        }),
+      ).toThrow(/exact untagged source-bound OCI archive/i);
+    },
+  );
 
   it("proves one exact VEX suppression and a wrong-subcomponent negative control", () => {
     const applied = structuredClone(raw);

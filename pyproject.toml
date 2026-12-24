@@ -7,7 +7,7 @@ name = "counterlab-kernel"
 version = "0.1.0"
 description = "Deterministic evidence kernel and external verifier for CounterLab"
 license = "MIT"
-license-files = ["LICENSE"]
+license-files = ["scientific-engines/licenses/counterlab-kernel-0.1.0/LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
   "nbformat==5.10.4",

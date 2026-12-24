@@ -231,7 +231,7 @@ describe("JudgeModeView", () => {
       screen.getByRole("heading", { name: /source reproduction is gated/i }),
     ).toBeInTheDocument();
     expect(document.body).toHaveTextContent(
-      /commands are withheld until the repository and MIT license are anonymously accessible/i,
+      /commands are withheld until the repository and its license are anonymously accessible/i,
     );
     expect(
       screen.queryByLabelText("CounterLab reproduction commands"),
