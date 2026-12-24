@@ -129,7 +129,7 @@ export const SubmissionPackageSchema = z
         readme: EvidenceReferenceSchema,
         license: z
           .object({
-            identifier: z.literal("MIT"),
+            identifier: z.literal("LicenseRef-MIT-NoAI-NC-1.0"),
             evidence: EvidenceReferenceSchema,
           })
           .strict(),

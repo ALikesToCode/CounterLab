@@ -411,9 +411,12 @@ export function assertGrypeOciArchiveBinding(
   });
   const { manifest, config } = assertEmbeddedImageIdentity(raw);
   const { target } = raw.source;
+  const licenseLabel = target.labels["org.opencontainers.image.licenses"];
   const expectedLabels = {
     "io.counterlab.source-tree-sha256": binding.sourceTreeSha256,
-    "org.opencontainers.image.licenses": "MIT",
+    // Images released before 24 December 2026 carry the MIT label.
+    "org.opencontainers.image.licenses":
+      licenseLabel === "MIT" ? "MIT" : "LicenseRef-MIT-NoAI-NC-1.0 AND MIT",
     "org.opencontainers.image.revision": binding.sourceCommit,
     "org.opencontainers.image.source": binding.sourceUrl,
   };

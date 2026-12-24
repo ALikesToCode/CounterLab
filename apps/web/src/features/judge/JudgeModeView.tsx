@@ -521,8 +521,8 @@ export function JudgeModeView({
           <h2 id="reproduce-title">Source reproduction is gated.</h2>
         </div>
         <p className={styles.reproductionGate}>
-          Local reproduction commands are withheld until the repository and MIT
-          License are anonymously accessible. CounterLab will not present
+          Local reproduction commands are withheld until the repository and its
+          license are anonymously accessible. CounterLab will not present
           unactionable source instructions as public evidence.
         </p>
       </section>

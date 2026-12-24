@@ -7,7 +7,7 @@ ENV PIP_DISABLE_PIP_VERSION_CHECK=1 \
 
 WORKDIR /build
 
-COPY LICENSE requirements.build.lock.txt pyproject.toml ./
+COPY scientific-engines/licenses/counterlab-kernel-0.1.0/LICENSE requirements.build.lock.txt pyproject.toml ./
 COPY services/kernel/src ./services/kernel/src
 
 RUN python -m venv /opt/counterlab-build-venv \
@@ -58,7 +58,7 @@ FROM python:3.13-slim-trixie@sha256:bffeb7bd6a85767587059c6ba23e1e9122078e3aa3fa
 ARG COUNTERLAB_SOURCE_COMMIT=unbound
 ARG COUNTERLAB_SOURCE_TREE_SHA256=unbound
 
-LABEL org.opencontainers.image.licenses="MIT" \
+LABEL org.opencontainers.image.licenses="LicenseRef-MIT-NoAI-NC-1.0 AND MIT" \
     org.opencontainers.image.revision="${COUNTERLAB_SOURCE_COMMIT}" \
     org.opencontainers.image.source="https://github.com/ALikesToCode/CounterLab" \
     io.counterlab.source-tree-sha256="${COUNTERLAB_SOURCE_TREE_SHA256}"
