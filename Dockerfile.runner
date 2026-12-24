@@ -10,6 +10,10 @@ WORKDIR /build
 COPY scientific-engines/licenses/counterlab-kernel-0.1.0/LICENSE requirements.build.lock.txt pyproject.toml ./
 COPY services/kernel/src ./services/kernel/src
 
+# The released wheel stores its MIT license at the top level, so keep that path here.
+RUN sed -i 's|^license-files = .*|license-files = ["LICENSE"]|' pyproject.toml \
+    && grep -Fxq 'license-files = ["LICENSE"]' pyproject.toml
+
 RUN python -m venv /opt/counterlab-build-venv \
     && /opt/counterlab-build-venv/bin/pip install --require-hashes --only-binary=:all: -r requirements.build.lock.txt \
     && /opt/counterlab-build-venv/bin/pip wheel --no-build-isolation --no-deps --wheel-dir /wheelhouse . \
